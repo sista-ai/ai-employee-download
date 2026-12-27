@@ -22,7 +22,8 @@
 </p>
 
 <p align="center">
-    <a href="https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Mac.dmg"><img src="https://img.shields.io/badge/Download_for_macOS-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS" /></a>
+    <a href="https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Mac.dmg"><img src="https://img.shields.io/badge/Download_for_Mac_(Apple_silicon)-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac (Apple silicon)" /></a>
+    <a href="https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Mac-Intel.dmg"><img src="https://img.shields.io/badge/Download_for_Mac_(Intel)-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac (Intel)" /></a>
     <a href="https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Windows.msi"><img src="https://img.shields.io/badge/Download_for_Windows-111827?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" /></a>
     <a href="https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Linux.AppImage"><img src="https://img.shields.io/badge/Download_for_Linux-111827?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux" /></a>
 </p>
@@ -72,7 +73,7 @@ The Desktop Controller is Sistava's free companion app for macOS, Windows, and L
 
 **Download → Open → Connect → Chat with your laptop.**
 
-1. ⬇️ **Download** the installer for your OS ([Mac](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Mac.dmg) · [Windows](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Windows.msi) · [Linux](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Linux.AppImage))
+1. ⬇️ **Download** the installer for your OS ([Mac with Apple silicon](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Mac.dmg) · [Mac with Intel](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Mac-Intel.dmg) · [Windows](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Windows.msi) · [Linux](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Linux.AppImage))
 2. 📂 **Open** the app and click **Sign in with Sistava** (free account, sign up in the browser that pops open)
 3. 🔗 **Connect** - approve, grant the OS permissions it asks for, and the app links to your account automatically
 4. 💬 **Chat** - go to sistava.com, tell your AI employee what to do, and it now has hands on your laptop
@@ -179,9 +180,12 @@ Grab the latest installer for your operating system:
 
 | OS | Installer | Download Link |
 | :--- | :--- | :--- |
-| **macOS** | `Sistava-Mac.dmg` | [Download macOS Installer](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Mac.dmg) |
+| **macOS, Apple silicon** (M1 or later) | `Sistava-Mac.dmg` | [Download for Apple silicon](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Mac.dmg) |
+| **macOS, Intel** | `Sistava-Mac-Intel.dmg` | [Download for Intel](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Mac-Intel.dmg) |
 | **Windows** | `Sistava-Windows.msi` | [Download Windows Installer](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Windows.msi) |
 | **Linux** | `Sistava-Linux.AppImage` | [Download Linux AppImage](https://github.com/sista-ai/ai-employee-download/releases/latest/download/Sistava-Linux.AppImage) |
+
+**Which Mac do you have?** Open the Apple menu and choose About This Mac. If it shows "Chip", take Apple silicon. If it shows "Processor", take Intel.
 
 All releases & release notes: [github.com/sista-ai/ai-employee-download/releases](https://github.com/sista-ai/ai-employee-download/releases)
 
@@ -215,7 +219,7 @@ All releases & release notes: [github.com/sista-ai/ai-employee-download/releases
 | :--- | :--- | :--- |
 | **macOS** | macOS 12 (Monterey) or later (Apple Silicon & Intel) | Grant Screen Recording + Accessibility permissions on first launch |
 | **Windows** | Windows 10 (64-bit) or later | `.msi` installer, standard user install |
-| **Linux** | glibc 2.31+ (Ubuntu 20.04+, Fedora 36+, Debian 11+) | `.AppImage`, requires `chmod +x` before running |
+| **Linux** | 64-bit, glibc 2.39 or later (Ubuntu 24.04, Linux Mint 22 and newer) | `.AppImage`, requires `chmod +x` before running |
 
 *Note: A free [sistava.com](https://sistava.com) account is required to sign in and connect. The app itself is free to download.*
 
